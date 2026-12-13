@@ -257,3 +257,22 @@ li + li {
     padding-top: 40px;
   }
 }
+
+/* A statement that must not be missed (e.g. "not a medical app"). */
+.notice {
+  max-width: var(--measure);
+  margin: 1.25rem 0;
+  padding: 0.9rem 1.1rem;
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-left: 4px solid var(--accent);
+  border-radius: 10px;
+}
+.notice strong {
+  display: block;
+  font-size: 1.1rem;
+  margin-bottom: 0.25rem;
+}
+.notice p {
+  margin: 0;
+}
