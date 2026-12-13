@@ -1,0 +1,23 @@
+# Checks every day that the live Ghostwriter Files pages (ghostwriter/) match this repository
+# and that their links work. GitHub emails the owner when it fails.
+name: Ghostwriter live site check
+
+on:
+  schedule:
+    - cron: '41 6 * * *'
+  push:
+    branches: [main]
+    paths: ['ghostwriter/**', '.github/scripts/check_ghostwriter_live.py', '.github/workflows/ghostwriter-live-check.yml']
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Wait for GitHub Pages after a push
+        if: github.event_name == 'push'
+        run: sleep 90
+      - name: Compare the live site and check links
+        run: python3 .github/scripts/check_ghostwriter_live.py
