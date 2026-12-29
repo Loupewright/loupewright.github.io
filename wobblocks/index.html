@@ -3,41 +3,77 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="color-scheme" content="light dark">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#5b30d6">
 <meta name="referrer" content="no-referrer">
 <meta name="description" content="Wobblocks is a physics block-stacking game for iPhone by Loupewright.">
 <title>Wobblocks: Loupewright</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='4' y='17' width='11' height='11' rx='2' fill='%23D4A24C'/%3E%3Crect x='17' y='17' width='11' height='11' rx='2' fill='%23D4A24C'/%3E%3Crect x='10' y='4' width='11' height='11' rx='2' fill='%23D4A24C' transform='rotate(8 15 9)'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Wobblocks: Loupewright">
+<meta property="og:description" content="Wobblocks is a physics block-stacking game for iPhone by Loupewright.">
+<meta property="og:url" content="https://loupewright.github.io/wobblocks/">
+<meta property="og:image" content="https://loupewright.github.io/wobblocks/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/wobblocks/img/favicon.png">
+<link rel="preload" href="/assets/fonts/nunito.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/lilita.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/wobblocks/theme.css">
 </head>
-<body>
-<header class="site-header">
-<div class="wrap">
-<a class="brand" href="/">Loupewright</a>
-<nav aria-label="Site"><a href="/wobblocks/">Wobblocks</a> <a href="/wobblocks/support/">Support</a> <a href="/wobblocks/privacy/">Privacy</a> <a href="/wobblocks/terms/">Terms</a></nav>
-</div>
+<body class="front">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+<a class="app" href="/"><img src="/assets/mark.svg" alt="" width="42" height="42">Loupewright</a>
+<nav aria-label="Wobblocks"><a href="/wobblocks/support/">Support</a> <a href="/wobblocks/privacy/">Privacy</a> <a href="/wobblocks/terms/">Terms</a></nav>
 </header>
-<main class="wrap">
-<section class="hero">
-<p class="kicker">Loupewright</p>
-<h1>Wobblocks</h1>
-<p class="tagline">Drop the blocks. Build it high. Hold it steady.</p>
-<p>A physics puzzle game for iPhone. Aim each falling block, stack them past the goal line or onto the star, and keep your tower still for three seconds. Wood, stone, ice, glue, bombs, wind and earthquakes make every level a little wobblier than the last.</p>
-<p>100 levels, a new Daily challenge every day, Sky High for climbing as far as you can, and Rush for quick towers against the clock. Free to play, with ads. No account needed: your progress stays on your iPhone.</p>
+<main id="main">
+<section class="start">
+<div>
+<h1 class="tiles" aria-label="Wobblocks"><span style="--c:#f0485c;--r:-4deg;--y:.02em">W</span><span style="--c:#ff8a2b;--r:3deg;--y:-.03em">O</span><span style="--c:#ffc928;--r:-2deg;--y:.03em">B</span><span style="--c:#3fd07b;--r:4deg;--y:0">B</span><span style="--c:#1fbfae;--r:-3deg;--y:-.02em">L</span><span style="--c:#2ec4f0;--r:2deg;--y:.03em">O</span><span style="--c:#4169f0;--r:-5deg;--y:-.03em">C</span><span style="--c:#a45bf0;--r:3deg;--y:.02em">K</span><span style="--c:#ff5fae;--r:-2deg;--y:0">S</span></h1>
+<p class="say">Drop the blocks. Build it high. Hold it steady.</p>
+<p>A physics puzzle game for iPhone. Aim each falling block, stack them past the goal line or onto the star, and keep your tower still for three seconds.</p>
+<p class="act"><a class="press" href="https://testflight.apple.com/join/eJckk1RD">Play the beta</a><span>Try Wobblocks early on iPhone with Apple TestFlight</span></p>
+</div>
+<div class="toy" id="toy" role="group" aria-label="Build a small tower" hidden>
+<output id="say" for="drop"></output>
+<svg id="tower" viewBox="0 0 400 480" aria-hidden="true"></svg>
+<div class="bar"><button class="move" id="left" type="button" aria-label="Move the block left">◀</button><button class="press" id="drop" type="button">Drop</button><button class="move" id="right" type="button" aria-label="Move the block right">▶</button></div>
+</div>
 </section>
-<ul class="cards">
-<li><a href="https://testflight.apple.com/join/eJckk1RD"><strong>Play the beta</strong><span>Try Wobblocks early on iPhone with Apple TestFlight</span></a></li>
+<section class="shots">
+<h2>Every level is a little wobblier than the last</h2>
+<ul class="reel">
+<li><img src="img/build.webp" alt="A Wobblocks level: a crane lowers a long blue block between two towers of ground, with stars to touch" width="720" height="1284" loading="lazy"><h3>Aim</h3><p>Drag to aim the block hanging from the crane, turn it, then drop it.</p></li>
+<li><img src="img/seesaw.webp" alt="A tower balanced on a seesaw while the countdown shows 1" width="720" height="1284" loading="lazy"><h3>Hold</h3><p>Past the goal line? Hands off, and hope it keeps still.</p></li>
+<li><img src="img/bomb.webp" alt="A small red bomb with a countdown of 3 next to a yellow block" width="720" height="1284" loading="lazy"><h3>Watch out</h3><p>Wood, stone, ice, glue, bombs, wind and earthquakes all get a say.</p></li>
+<li><img src="img/win.webp" alt="The Level clear banner with three gold stars and confetti over a finished tower" width="720" height="1284" loading="lazy"><h3>Clear it</h3><p>Three stars if you were tidy about it.</p></li>
+</ul>
+</section>
+<section class="modes">
+<h2>Pick your kind of trouble</h2>
+<ul>
+<li><div><h3>100 levels</h3><p>Handmade, and every one of them free to play.</p></div><div class="grid" aria-hidden="true"><i style="--c:#2ec4f0">1</i><i style="--c:#ff5fae">2</i><i style="--c:#4169f0">3</i><i style="--c:#ffa928">4</i><i style="--c:#1fbfae">5</i><i style="--c:#3fbf6b">6</i><i style="--c:#a45bf0">7</i><i style="--c:#7b78f5">8</i><i style="--c:#f0485c">9</i><i style="--c:#ff7a2b">10</i><i style="--c:#ffa928">11</i><i style="--c:#1fbfae">12</i><i style="--c:#3fbf6b">13</i><i style="--c:#a45bf0">14</i><i style="--c:#7b78f5">15</i><i style="--c:#f0485c">16</i><i style="--c:#ff7a2b">17</i><i style="--c:#2ec4f0">18</i><i style="--c:#ff5fae">19</i><i style="--c:#4169f0">20</i></div></li>
+<li style="--c:#c93a7e"><h3>Daily</h3><p>A new challenge every day.</p></li>
+<li style="--c:#128a7e"><h3>Sky High</h3><p>Climb as far as you can.</p></li>
+<li style="--c:#ffa02e;--t:#3b2300"><h3>Rush</h3><p>Quick towers against the clock.</p></li>
+</ul>
+</section>
+<section class="help">
+<h2>Good to know</h2>
+<p>Free to play, with ads. No account needed: your progress stays on your iPhone.</p>
+<ul>
 <li><a href="support/"><strong>Support</strong><span>Questions, problems and how to reach us</span></a></li>
 <li><a href="privacy/"><strong>Privacy Policy</strong><span>What the game stores, and what its ads collect</span></a></li>
 <li><a href="terms/"><strong>Terms of Use</strong><span>The rules for using the game, coins and purchases</span></a></li>
 </ul>
+</section>
+<script src="tower.js" defer></script>
 </main>
-<footer class="site-footer">
-<div class="wrap">
+<footer class="foot">
+<p>More from <a href="/">Loupewright</a></p>
+<ul class="others"><li><a href="/ghostwriter/"><img src="/ghostwriter/img/icon.webp" alt="" width="32" height="32" loading="lazy">The Ghostwriter Files</a></li><li><a href="/pawblitz/"><img src="/pawblitz/img/icon.webp" alt="" width="32" height="32" loading="lazy">Paw Blitz</a></li><li><a href="/telltale/"><img src="/telltale/img/icon.webp" alt="" width="32" height="32" loading="lazy">Telltale</a></li></ul>
 <p>Loupewright is an independent app developer.<br>
 Contact: <a href="mailto:Loupewright@proton.me">Loupewright@proton.me</a></p>
-<p><a href="/wobblocks/">Wobblocks</a> <a href="/wobblocks/support/">Support</a> <a href="/wobblocks/privacy/">Privacy</a> <a href="/wobblocks/terms/">Terms</a></p>
-</div>
 </footer>
 </body>
 </html>

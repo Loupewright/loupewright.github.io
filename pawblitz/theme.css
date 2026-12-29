@@ -1,0 +1,55 @@
+/* Paw Blitz: a snowy downhill. Every section is cut at the slope's angle. */
+:root {
+  --page: #e4e6ff; --ink: #2a1633; --red: #c3203a; --sky: #4d9bbb; --focus: #2a1633; --link: #a5142d;
+  --body: "Nunito", system-ui, sans-serif; --display: "Titan One", "Nunito", sans-serif;
+  --sheet: #fff; --sheet-ink: #2a1633; --sheet-soft: #66566e; --rule: #dcdcf4; --cut: clamp(2rem, 6vw, 5.5rem);
+}
+body { font-weight: 600; }
+h1, h2, h3, .app, .toc summary { font-weight: 400; }
+.doc h3 { font-family: var(--body); font-weight: 900; }
+.app { font-size: 1.35rem; }
+.inner .top { background: var(--sky); color: #1d0f24; }
+.banner { background: linear-gradient(#e4e6ff00 72%, #e4e6ff), url("img/hero.webp") 100% 45% / 150% auto; padding-top: clamp(3rem, 9vw, 7rem); padding-bottom: 6.5rem; }
+.stroke, .banner h1 { color: #fff; -webkit-text-stroke: .17em #2a1633; paint-order: stroke fill; letter-spacing: .02em; }
+
+.front .top { position: absolute; inset: 0 0 auto; color: #1d0f24; }
+.ride { position: relative; }
+.ride picture img { width: 100%; height: clamp(30rem, 86vh, 54rem); object-fit: cover; object-position: 20% 60%; }
+.ride picture::after { content: ""; position: absolute; inset: auto 0 0; height: 5rem; background: linear-gradient(#e4e6ff00, #e4e6ff); }
+.title { position: absolute; left: 41%; right: var(--gut); top: 16%; }
+.title h1 { font-size: clamp(3rem, 8.4vw, 8rem); line-height: .95; }
+.title p { font: 400 clamp(1.3rem, 2.5vw, 2.1rem)/1.25 var(--display); margin: 1rem 0 1.6rem; max-width: 15em; }
+.go { display: inline-block; font: 400 clamp(1.25rem, 2.2vw, 1.7rem)/1 var(--display); color: #fff; background: var(--red); padding: 1.15rem 2rem 1.2rem; border-radius: 99rem; text-decoration: none; border: 4px solid #2a1633; box-shadow: 0 .4rem 0 #2a1633; }
+.go:hover { background: #d92a46; } .go:active { transform: translateY(.3rem); box-shadow: 0 .1rem 0 #2a1633; }
+.about { padding: 1.5rem var(--side) clamp(2rem, 5vw, 4rem); display: grid; grid-template-columns: 1.3fr 1fr; gap: 1rem 4rem; font-size: 1.2rem; line-height: 1.55; }
+.about p { margin: 0; }
+
+.worlds { display: grid; grid-template-columns: repeat(3, 1fr); list-style: none; margin: 0; padding: 0; background: #2a1633; }
+.worlds, .risk { clip-path: polygon(0 0, 100% var(--cut), 100% 100%, 0 calc(100% - var(--cut))); }
+.worlds li { position: relative; } .worlds li + li { margin-left: -1px; }
+.worlds img { width: 100%; height: clamp(24rem, 42vw, 40rem); object-fit: cover; }
+.worlds li:nth-child(2) img { translate: 0 calc(var(--cut) / 3); } .worlds li:nth-child(3) img { translate: 0 calc(var(--cut) / 1.5); }
+.worlds div { position: absolute; inset: auto 0 0; padding: 5rem 1.4rem calc(var(--cut) + 1.4rem); color: #fff; background: linear-gradient(transparent, #2a1633e0 60%); }
+.worlds h2 { font-size: clamp(1.8rem, 3.4vw, 3rem); } .worlds p { margin: .2rem 0 0; font-weight: 800; }
+
+.bank { padding: clamp(2.5rem, 7vw, 5.5rem) var(--side); display: grid; grid-template-columns: .8fr 1.2fr; gap: 2rem clamp(2rem, 6vw, 5rem); align-items: center; }
+.bank img { border-radius: 50%; } .bank .big { width: min(100%, 24rem); aspect-ratio: 1; object-fit: cover; justify-self: center; border-radius: 50%; border: 7px solid #fff; }
+.bank h2 { font-size: clamp(2rem, 5vw, 3.6rem); color: var(--red); margin-bottom: 1rem; }
+.bank p { font-size: 1.15rem; max-width: 34rem; }
+.more { display: grid; grid-template-columns: 1fr 1fr; gap: 1.6rem; padding: 0 var(--side) clamp(1rem, 4vw, 3rem); }
+.more > div { display: grid; grid-template-columns: 8.5rem 1fr; gap: 1.3rem; align-items: center; }
+.more img { border-radius: 50%; border: 5px solid #fff; } .more h2 { font-size: 1.6rem; margin-bottom: .35rem; } .more p { margin: 0; }
+.foot { background: #2a1633; color: #fff; --focus: #fff; padding-top: calc(var(--cut) + 1.6rem); clip-path: polygon(0 0, 100% var(--cut), 100% 100%, 0 100%); }
+.help { padding-bottom: 2rem; } .help a strong { font-weight: 900; color: var(--link); }
+/* the button on the demo's privacy page */
+.doc button { font: 800 1rem var(--body); color: #fff; background: var(--red); border: 0; border-radius: 99rem; padding: .8rem 1.4rem; cursor: pointer; }
+@media (max-width: 760px) {
+  .front .top { position: relative; background: #71b1c9; }
+  .front .ride { margin-top: -1px; }
+  .front .ride picture img { height: clamp(31rem, 78svh, 42rem); object-position: 50% 0; }
+  .front .title { left: var(--gut); right: var(--gut); top: auto; bottom: 1rem; text-align: center; } .title p { margin: .6rem auto 1.1rem; }
+  .front .title h1 { font-size: clamp(3rem, 16.5vw, 5rem); }
+  .banner { background-size: auto, 62rem auto; background-position: 0 0, 82% 45%; }
+  .about, .bank, .more { grid-template-columns: 1fr; } .worlds { grid-template-columns: 1fr; } .worlds img { height: 24rem; } .worlds li:nth-child(n) img { translate: none; } .worlds div { padding-bottom: 1.2rem; } .worlds li:last-child div { padding-bottom: calc(var(--cut) + 1.2rem); }
+}
+@media (prefers-color-scheme: dark) { .inner { --page: #241a3d; --ink: #f3efff; --sheet: #33264f; --sheet-ink: #f3efff; --sheet-soft: #cbbfe0; --rule: #51406f; --link: #ffb3bf; } .inner .banner { background-image: linear-gradient(#241a3d00 72%, #241a3d), url("img/hero.webp"); } }

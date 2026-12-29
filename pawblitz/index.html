@@ -4,39 +4,70 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#4d9bbb">
 <meta name="referrer" content="no-referrer">
 <meta name="description" content="Paw Blitz is an endless downhill game in development by Loupewright.">
 <title>Paw Blitz: Loupewright</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='4' y='17' width='11' height='11' rx='2' fill='%23D4A24C'/%3E%3Crect x='17' y='17' width='11' height='11' rx='2' fill='%23D4A24C'/%3E%3Crect x='10' y='4' width='11' height='11' rx='2' fill='%23D4A24C' transform='rotate(8 15 9)'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Paw Blitz: Loupewright">
+<meta property="og:description" content="Paw Blitz is an endless downhill game in development by Loupewright.">
+<meta property="og:url" content="https://loupewright.github.io/pawblitz/">
+<meta property="og:image" content="https://loupewright.github.io/pawblitz/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/pawblitz/img/favicon.png">
+<link rel="preload" href="/assets/fonts/nunito.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/titan.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/pawblitz/theme.css">
 </head>
-<body>
-<header class="site-header">
-<div class="wrap">
-<a class="brand" href="/">Loupewright</a>
-<nav aria-label="Site"><a href="/pawblitz/">Paw Blitz</a> <a href="/pawblitz/support/">Support</a> <a href="/pawblitz/privacy/">Privacy</a></nav>
-</div>
+<body class="front">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+<a class="app" href="/"><img src="/assets/mark.svg" alt="" width="42" height="42">Loupewright</a>
+<nav aria-label="Paw Blitz"><a href="/pawblitz/play/">Play the demo</a> <a href="/pawblitz/support/">Support</a> <a href="/pawblitz/privacy/">Privacy</a></nav>
 </header>
-<main class="wrap">
-<section class="hero">
-<p class="kicker">Loupewright</p>
-<h1>Paw Blitz</h1>
-<p class="tagline">Roll faster. Stack higher. Bank it or risk it.</p>
-<p>An endless downhill game. Ride a growing snowball, a tumbleweed or a wave, pick up stranded animals to multiply your points, then bank them at a lodge or risk one more. One crash topples the lot.</p>
-<p>Three worlds, a new daily slope in each, races against three rivals, tricks, and animals and outfits to unlock with coins you earn by playing. Free to play on iPhone and iPad, with optional ads for players aged 16 or over. No account needed. Paw Blitz is not on the App Store yet.</p>
+<main id="main">
+<section class="ride">
+<picture><source media="(max-width: 760px)" srcset="img/hero-tall.webp"><img src="img/hero.webp" alt="A penguin in a red hat rides a giant snowball down a mountain, with a fox, a bear and a yeti stacked on its head" width="2200" height="1169" fetchpriority="high"></picture>
+<div class="title">
+<h1 class="stroke">Paw Blitz</h1>
+<p class="stroke">Roll faster. Stack higher. Bank it or risk it.</p>
+<a class="go" href="play/">Play the demo</a>
+</div>
 </section>
-<ul class="cards">
-<li><a href="play/"><strong>Play the demo</strong><span>One world, free, in your browser. Nothing to install and no account</span></a></li>
+<section class="about">
+<p>An endless downhill game. Ride a growing snowball, a tumbleweed or a wave, pick up stranded animals to multiply your points, then bank them at a lodge or risk one more. One crash topples the lot.</p>
+<p>The demo is one world, free, in your browser. Nothing to install and no account.</p>
+</section>
+<ul class="worlds">
+<li><img src="img/snow.webp" alt="A yeti on a snowball under the northern lights, a penguin on its head" width="1100" height="880" loading="lazy"><div><h2>Snow</h2><p>Ride a growing snowball</p></div></li>
+<li><img src="img/dunes.webp" alt="A fox on a tumbleweed in the desert, a bear on its head" width="1100" height="880" loading="lazy"><div><h2>Dunes</h2><p>Ride a tumbleweed</p></div></li>
+<li><img src="img/surf.webp" alt="A bear on a wave at sunset, a penguin and a fox on its head" width="1100" height="880" loading="lazy"><div><h2>Surf</h2><p>Ride a wave</p></div></li>
+</ul>
+<section class="bank">
+<img src="img/tower.webp" alt="A penguin on a snowball at sunset with six animals stacked on its head, and the words 6 high" width="800" height="800" loading="lazy" class="big">
+<div><h2>One more animal?</h2>
+<p>Every animal on your head multiplies your points. Roll through a lodge and they are safe. Roll past it, and the next crash topples the lot.</p>
+<p>A new daily slope in each world, and animals and outfits to unlock with coins you earn by playing.</p></div>
+</section>
+<section class="more">
+<div><img src="img/race1.webp" alt="A fox on top of a wave, with the words 1st" width="640" height="640" loading="lazy"><div><h2>Race</h2><p>Take on three rivals, all the way down.</p></div></div>
+<div><img src="img/tricks15.webp" alt="A fox in mid-air, with the words 15 tricks" width="640" height="640" loading="lazy"><div><h2>Show off</h2><p>Swipe in the air for a trick.</p></div></div>
+</section>
+<section class="help">
+<h2>Good to know</h2>
+<p>Free to play on iPhone and iPad, with optional ads for players aged 16 or over. No account needed. Paw Blitz is not on the App Store yet.</p>
+<ul>
 <li><a href="support/"><strong>Support</strong><span>Questions, problems and how to reach us</span></a></li>
 <li><a href="privacy/"><strong>Privacy Policy</strong><span>What the game stores, what its ads collect, and no ads under 16</span></a></li>
 </ul>
+</section>
 </main>
-<footer class="site-footer">
-<div class="wrap">
+<footer class="foot">
+<p>More from <a href="/">Loupewright</a></p>
+<ul class="others"><li><a href="/ghostwriter/"><img src="/ghostwriter/img/icon.webp" alt="" width="32" height="32" loading="lazy">The Ghostwriter Files</a></li><li><a href="/wobblocks/"><img src="/wobblocks/img/icon.webp" alt="" width="32" height="32" loading="lazy">Wobblocks</a></li><li><a href="/telltale/"><img src="/telltale/img/icon.webp" alt="" width="32" height="32" loading="lazy">Telltale</a></li></ul>
 <p>Loupewright is an independent app developer.<br>
 Contact: <a href="mailto:Loupewright@proton.me">Loupewright@proton.me</a></p>
-<p><a href="/pawblitz/">Paw Blitz</a> <a href="/pawblitz/support/">Support</a> <a href="/pawblitz/privacy/">Privacy</a></p>
-</div>
 </footer>
 </body>
 </html>

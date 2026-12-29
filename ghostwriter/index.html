@@ -3,40 +3,75 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="color-scheme" content="light dark">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#1a1215">
 <meta name="referrer" content="no-referrer">
 <meta name="description" content="Loupewright makes The Ghostwriter Files, a detective puzzle game for iPhone.">
 <title>Loupewright: The Ghostwriter Files</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='13' cy='13' r='9' fill='none' stroke='%23D4A24C' stroke-width='4'/%3E%3Cpath d='M20 20l9 9' stroke='%23D4A24C' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Loupewright: The Ghostwriter Files">
+<meta property="og:description" content="Loupewright makes The Ghostwriter Files, a detective puzzle game for iPhone.">
+<meta property="og:url" content="https://loupewright.github.io/ghostwriter/">
+<meta property="og:image" content="https://loupewright.github.io/ghostwriter/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="./img/favicon.png">
+<link rel="preload" href="./fonts/lora.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="./fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="./style.css">
 </head>
-<body>
-<header class="site-header">
-<div class="wrap">
-<a class="brand" href="https://loupewright.github.io/">Loupewright</a>
-<nav aria-label="Site"><a href="./">Home</a> <a href="./support/">Support</a> <a href="./privacy/">Privacy</a> <a href="./terms/">Terms</a> <a href="./ai/">AI</a></nav>
-</div>
+<body class="front">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+<a class="app" href="/"><img src="/assets/mark.svg" alt="" width="42" height="42">Loupewright</a>
+<nav aria-label="The Ghostwriter Files"><a href="./support/">Support</a> <a href="./privacy/">Privacy</a> <a href="./terms/">Terms</a> <a href="./ai/">AI</a></nav>
 </header>
-<main class="wrap">
-<section class="hero">
-<p class="kicker">Loupewright</p>
+<main id="main">
+<section class="scene">
+<img src="./img/office.webp" alt="" width="768" height="1152" fetchpriority="high">
+<div>
 <h1>The Ghostwriter Files</h1>
-<p class="tagline">Detective puzzles: real or AI?</p>
+<p class="say">Detective puzzles: real or AI?</p>
 <p>A story-driven detective game for iPhone. You are a fraud investigator working through a run of cases, one short clue at a time, learning to tell AI-made content from human-made content.</p>
-<p>One price, the whole game. No account, no ads, no in-app purchases. Your progress stays on your iPhone.</p>
+</div>
 </section>
-<ul class="cards">
+<section class="puzzle">
+<h2>Three notes from one morning</h2>
+<p>A school got these before class. One of them was pasted from a chatbot. Which?</p>
+<div class="notes">
+<svg viewBox="0 0 1000 80" preserveAspectRatio="none" aria-hidden="true"><path d="M-400 0 L167 43 Q333 60 500 43 Q667 60 833 43 L1400 -4" fill="none" stroke="#b03a2e" stroke-width="3" vector-effect="non-scaling-stroke"/></svg>
+<button class="note" type="button" aria-pressed="false" style="--r:-1.6deg">Joe was sick in the night so he's home today. Should be back Thursday. Sue<small>Sent Tue 11 Feb, 07:48</small></button>
+<button class="note" type="button" aria-pressed="false" style="--r:.9deg">Dear Mr. Hensley, Hannah has a heavy cold and will be off today. We expect her back on Wednesday. Yours sincerely, P. Mensah<small>Sent Tue 11 Feb, 07:31</small></button>
+<button class="note" type="button" aria-pressed="false" data-bot style="--r:-.7deg">Certainly! Here is a polite absence note you can send: Dear Mr. Hensley, please excuse my daughter's absence yesterday due to a fever. Best regards, [Parent's Name]<small>Sent Tue 11 Feb, 08:00</small></button>
+</div>
+<output id="verdict">Tap the note you suspect.</output>
+</section>
+<section class="files">
+<h2>The files get harder</h2>
+<p>Fake flyers, profile photos, crowd pictures, invoices. Some are honest. Some were made in seconds.</p>
+<ul class="wall">
+<li><img src="./img/ringlight.webp" alt="A painted scene: a ring light and a phone in front of a wall of pinned photos" width="640" height="967" loading="lazy"></li>
+<li><img class="shot" src="./img/small-print.webp" alt="A puzzle with lost-cat flyers to compare" width="640" height="1391" loading="lazy"><p>Three flyers, one phone number nobody could ring.</p></li>
+<li><img class="shot" src="./img/standing-room.webp" alt="A puzzle with a photo of a full hall and numbered spots to tap" width="640" height="1391" loading="lazy"><p>Hundreds in a hall that holds 120.</p></li>
+<li><img class="shot" src="./img/mrs-owens.webp" alt="Mrs. Owens at her door, telling you about a student who came looking for a landlord" width="640" height="1391" loading="lazy"><p>There is no landlord.</p></li>
+</ul>
+</section>
+<section class="help">
+<h2>One price, the whole game</h2>
+<p>No account, no ads, no in-app purchases. Your progress stays on your iPhone.</p>
+<ul>
 <li><a href="./support/"><strong>Support</strong><span>Questions, problems and how to reach us</span></a></li>
 <li><a href="./privacy/"><strong>Privacy Policy</strong><span>What the game stores, and what it does not collect</span></a></li>
 <li><a href="./terms/"><strong>Terms of Use</strong><span>The rules for using the game</span></a></li>
+<li><a href="./ai/"><strong>AI use</strong><span>Which parts of the game were made with AI tools</span></a></li>
 </ul>
+</section>
+<script src="./puzzle.js" defer></script>
 </main>
-<footer class="site-footer">
-<div class="wrap">
+<footer class="foot">
+<p>More from <a href="/">Loupewright</a></p>
+<ul class="others"><li><a href="/wobblocks/"><img src="/wobblocks/img/icon.webp" alt="" width="32" height="32" loading="lazy">Wobblocks</a></li><li><a href="/pawblitz/"><img src="/pawblitz/img/icon.webp" alt="" width="32" height="32" loading="lazy">Paw Blitz</a></li><li><a href="/telltale/"><img src="/telltale/img/icon.webp" alt="" width="32" height="32" loading="lazy">Telltale</a></li></ul>
 <p>Loupewright is an independent app developer.<br>
 Contact: <a href="mailto:Loupewright@proton.me">Loupewright@proton.me</a></p>
-<p><a href="./">Home</a> <a href="./support/">Support</a> <a href="./privacy/">Privacy</a> <a href="./terms/">Terms</a> <a href="./ai/">AI</a></p>
-</div>
 </footer>
 </body>
 </html>
