@@ -40,5 +40,5 @@
 .lost h1 { font-size: clamp(2.4rem, 7vw, 5rem); font-weight: 800; letter-spacing: -.04em; margin-bottom: 1rem; }
 .lost > div { padding-bottom: 3rem; } .lost ul { padding: 0; list-style: none; } .lost li a { display: inline-block; padding: .4rem 0; font-weight: 700; }
 @media (max-width: 700px) { .lost { grid-template-columns: 1fr; } }
-@font-face { font-family: "Fraunces"; src: url("/ghostwriter/fonts/fraunces.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
-@font-face { font-family: "Lora"; src: url("/ghostwriter/fonts/lora.woff2") format("woff2"); font-weight: 400 700; font-display: swap; }
+@font-face { font-family: "Fraunces"; src: url("/assets/fonts/fraunces.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: "Lora"; src: url("/assets/fonts/lora.woff2") format("woff2"); font-weight: 400 700; font-display: swap; }
